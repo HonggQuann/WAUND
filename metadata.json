@@ -1,0 +1,6 @@
+{
+  "name": "Lunar Clock",
+  "description": "Minimalist landscape digital desk clock displaying 24-hour time, Gregorian calendar, and accurate Vietnamese lunar calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
